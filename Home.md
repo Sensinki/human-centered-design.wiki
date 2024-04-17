@@ -1,8 +1,9 @@
-Welcome to the human-centered-design wiki!
+# Human Centered Design 🎨  
 
-What is this project? (more explanation)
+Welcome to the documentation of Human Centered Design! You are going to see in the wiki what
 
-Inleiding
+## What is this project? 
 
-What are you going to see in this wiki?
+## Inleiding
+
 
