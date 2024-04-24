@@ -1,5 +1,3 @@
-## Features 
-
 ### Being able to see the clipboard 
 
 Nicolette has difficulty with copy pasting, so to make the process easier I added a feature that shows her what she has copied to the clipboard.
