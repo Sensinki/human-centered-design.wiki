@@ -1,4 +1,3 @@
-# Persona
 
 ## Who is the user?
 
