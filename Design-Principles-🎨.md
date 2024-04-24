@@ -29,3 +29,10 @@ We asked about Nicolette's ideas and specific pain points during our research an
 _Designing websites for people with disabilities is in large part uncharted territory. Nonsense can be a useful tool to investigate the unknown._
 
 To make it engaging and memorable for Nicolette to learn how to use this tool, I added a function to my website where it shows her a congratulations message if she is able to select and copy a paragraph.
+
+
+***
+
+## Resources
+
+* https://exclusive-design.vasilis.nl/
