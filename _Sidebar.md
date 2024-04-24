@@ -9,5 +9,3 @@
 ### [Week 3 📆](https://github.com/Sensinki/human-centered-design/wiki/Week-3)
 ### [Week 4 📆](https://github.com/Sensinki/human-centered-design/wiki/Week-4)
 
-
-### [Resources 📚](https://github.com/Sensinki/human-centered-design/wiki/Resources-%F0%9F%93%9A)
