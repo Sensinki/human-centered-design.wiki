@@ -4,8 +4,8 @@
 ### [Features 🔥](https://github.com/Sensinki/human-centered-design/wiki/Features-%F0%9F%94%A5)
 ### [Design Principles 🎨](https://github.com/Sensinki/human-centered-design/wiki/Design-Principles-%F0%9F%8E%A8)
 
-### [Week 1 🧪](https://github.com/Sensinki/human-centered-design/wiki/Week-1)
-### [Week 2 🧪](https://github.com/Sensinki/human-centered-design/wiki/Week-1)
-### [Week 3 🧪](https://github.com/Sensinki/human-centered-design/wiki/Week-1)
+### [Week 1 📆](https://github.com/Sensinki/human-centered-design/wiki/Week-1)
+### [Week 2 📆](https://github.com/Sensinki/human-centered-design/wiki/Week-2)
+### [Week 3 📆](https://github.com/Sensinki/human-centered-design/wiki/Week-3)
 
 ### [Resources 📚](https://github.com/Sensinki/human-centered-design/wiki/Resources-%F0%9F%93%9A)
